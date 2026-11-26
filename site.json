@@ -76,6 +76,10 @@
         {
             "label": "Lecture 17 · Confidence Intervals",
             "file": "pages/Lecture 17 - Mean Square Error, Confidence Intervals for a Mean and a Proportion.html"
+        },
+        {
+            "label": "Lecture 18 · Sample Size and t Intervals",
+            "file": "pages/Lecture 18 - Proportion Interval, One-Sided Bounds, Sample Size and the t Distribution.html"
         }
     ]
 }
