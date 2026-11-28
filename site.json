@@ -10,6 +10,10 @@
             "file": "pages/index.html"
         },
         {
+            "label": "Course Outline · Fall 2026",
+            "file": "pages/Course Outline - Schedule, Grading and Homework.html"
+        },
+        {
             "label": "Lecture 1 · Sampling and Data",
             "file": "pages/Lecture 1 - Sampling, Types of Data and Frequency Distributions.html"
         },

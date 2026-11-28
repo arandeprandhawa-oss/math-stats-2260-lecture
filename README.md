@@ -6,6 +6,7 @@
 ## Pages
 
 - [MATH 2260 lecture notes](https://arandeprandhawa-oss.github.io/math-stats-2260-lecture/#math-2260-lecture-notes) - [open on its own](https://arandeprandhawa-oss.github.io/math-stats-2260-lecture/pages/index.html)
+- [Course Outline · Fall 2026](https://arandeprandhawa-oss.github.io/math-stats-2260-lecture/#course-outline-fall-2026) - [open on its own](https://arandeprandhawa-oss.github.io/math-stats-2260-lecture/pages/Course%20Outline%20-%20Schedule%2C%20Grading%20and%20Homework.html)
 - [Lecture 1 · Sampling and Data](https://arandeprandhawa-oss.github.io/math-stats-2260-lecture/#lecture-1-sampling-and-data) - [open on its own](https://arandeprandhawa-oss.github.io/math-stats-2260-lecture/pages/Lecture%201%20-%20Sampling%2C%20Types%20of%20Data%20and%20Frequency%20Distributions.html)
 - [Lecture 2 · Shape, Center and Spread](https://arandeprandhawa-oss.github.io/math-stats-2260-lecture/#lecture-2-shape-center-and-spread) - [open on its own](https://arandeprandhawa-oss.github.io/math-stats-2260-lecture/pages/Lecture%202%20-%20Shapes%20of%20Distributions%2C%20Mean%2C%20Median%20and%20Standard%20Deviation.html)
 - [Lecture 3 · Box Plots, Sets and Axioms](https://arandeprandhawa-oss.github.io/math-stats-2260-lecture/#lecture-3-box-plots-sets-and-axioms) - [open on its own](https://arandeprandhawa-oss.github.io/math-stats-2260-lecture/pages/Lecture%203%20-%20Quartiles%2C%20Box%20Plots%2C%20Sets%20and%20Probability%20Axioms.html)
