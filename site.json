@@ -84,6 +84,10 @@
         {
             "label": "Lecture 18 · Sample Size and t Intervals",
             "file": "pages/Lecture 18 - Proportion Interval, One-Sided Bounds, Sample Size and the t Distribution.html"
+        },
+        {
+            "label": "Lecture 19 · Prediction Intervals and Testing",
+            "file": "pages/Lecture 19 - t Interval Example, Prediction Intervals and Introduction to Hypothesis Testing.html"
         }
     ]
 }
