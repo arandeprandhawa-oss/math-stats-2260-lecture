@@ -88,6 +88,10 @@
         {
             "label": "Lecture 19 · Prediction Intervals and Testing",
             "file": "pages/Lecture 19 - t Interval Example, Prediction Intervals and Introduction to Hypothesis Testing.html"
+        },
+        {
+            "label": "Lecture 20 · Hypothesis Tests and Errors",
+            "file": "pages/Lecture 20 - Hypotheses, Classical and p-Value Methods, One-Tailed Tests and Type 1 and 2 Errors.html"
         }
     ]
 }
