@@ -92,6 +92,10 @@
         {
             "label": "Lecture 20 · Hypothesis Tests and Errors",
             "file": "pages/Lecture 20 - Hypotheses, Classical and p-Value Methods, One-Tailed Tests and Type 1 and 2 Errors.html"
+        },
+        {
+            "label": "Lecture 21 · t Tests and Scatter Plots",
+            "file": "pages/Lecture 21 - z and t Tests for a Mean, Scatter Plots and Correlation.html"
         }
     ]
 }
