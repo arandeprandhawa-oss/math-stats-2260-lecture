@@ -96,6 +96,10 @@
         {
             "label": "Lecture 21 · t Tests and Scatter Plots",
             "file": "pages/Lecture 21 - z and t Tests for a Mean, Scatter Plots and Correlation.html"
+        },
+        {
+            "label": "Lecture 22 · Correlation and Least Squares",
+            "file": "pages/Lecture 22 - Correlation Coefficient, Least Squares Line, Residuals and Coefficient of Determination.html"
         }
     ]
 }
