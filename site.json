@@ -100,6 +100,10 @@
         {
             "label": "Lecture 22 · Correlation and Least Squares",
             "file": "pages/Lecture 22 - Correlation Coefficient, Least Squares Line, Residuals and Coefficient of Determination.html"
+        },
+        {
+            "label": "Regression Practice · Answers",
+            "file": "pages/Regression and Correlation Questions - Worked Answers.html"
         }
     ]
 }
